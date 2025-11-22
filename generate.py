@@ -22,7 +22,7 @@ class MidiCsvResponse(BaseModel):
 print("Describe el groove, estilo, instrumentos, etc:")
 user_prompt = input("> ")
 
-print("\n🧠 Generando CSV vía Pydantic...\n")
+print("\n🧠 Generando CSV...\n")
 
 response = client.responses.parse(
     model="gpt-4.1",
